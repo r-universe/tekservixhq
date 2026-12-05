@@ -1,5 +1,10 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "smsgora"]
+	path = smsgora
+	url = https://github.com/tekservixhq/smsgora-r
+[submodule "waservix"]
+	path = waservix
+	url = https://github.com/tekservixhq/waservix-r
